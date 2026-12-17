@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="Segoe UI,Arial,sans-serif">
+<rect width="1600" height="900" fill="#0d1126"/>
+<text x="72" y="130" font-size="84" font-weight="700" fill="#ffffff">AI Heart + Brain</text>
+<text x="72" y="185" font-size="36" fill="#bec8eb">30 simulated emotion signals. Errors become lessons.</text>
+<rect x="72" y="240" width="1456" height="560" rx="22" fill="#111422" stroke="#465082" stroke-width="2"/>
+<path d="M72 262 a22 22 0 0 1 22-22 h1412 a22 22 0 0 1 22 22 v30 h-1456 z" fill="#1a1e32"/>
+<circle cx="105" cy="266" r="9" fill="#ff5f56"/><circle cx="139" cy="266" r="9" fill="#ffbd2e"/><circle cx="173" cy="266" r="9" fill="#27c93f"/>
+<text x="215" y="275" font-size="21" fill="#aab4d7" font-family="Consolas,monospace">simulated affect - not consciousness</text>
+
+<g fill="#233c6e" stroke="#6eaaff" stroke-width="4">
+<circle cx="505" cy="395" r="72"/><circle cx="580" cy="445" r="82"/><circle cx="490" cy="500" r="74"/><circle cx="580" cy="545" r="64"/></g>
+<path d="M455 400 L500 455 L460 520 M545 390 L515 460 L560 530" stroke="#8cc3ff" stroke-width="5" fill="none"/>
+<path d="M310 640 C180 530 142 455 142 395 C142 330 190 292 245 292 C282 292 305 312 310 338 C315 312 338 292 375 292 C430 292 478 330 478 395 C478 455 440 530 310 640 Z" fill="#f4506e" stroke="#ff96aa" stroke-width="4"/>
+<polyline points="228,480 282,480 305,432 333,522 357,480 405,480" fill="none" stroke="#ffffff" stroke-width="7"/>
+<text x="400" y="732" font-size="26" fill="#aab4d7" text-anchor="middle">heart + brain</text>
+<text x="760" y="369" font-size="26" font-weight="700" fill="#ffffff">joy</text><rect x="950" y="345" width="420" height="30" rx="15" fill="#262c4a"/><rect x="950" y="345" width="315" height="30" rx="15" fill="#50dc8c"/><text x="1390" y="369" font-size="24" fill="#aab4d7">75</text><text x="760" y="447" font-size="26" font-weight="700" fill="#ffffff">pain</text><rect x="950" y="423" width="420" height="30" rx="15" fill="#262c4a"/><rect x="950" y="423" width="151" height="30" rx="15" fill="#ff6e6e"/><text x="1390" y="447" font-size="24" fill="#aab4d7">36</text><text x="760" y="525" font-size="26" font-weight="700" fill="#ffffff">curiosity</text><rect x="950" y="501" width="420" height="30" rx="15" fill="#262c4a"/><rect x="950" y="501" width="260" height="30" rx="15" fill="#ffc850"/><text x="1390" y="525" font-size="24" fill="#aab4d7">62</text><text x="760" y="603" font-size="26" font-weight="700" fill="#ffffff">caution</text><rect x="950" y="579" width="420" height="30" rx="15" fill="#262c4a"/><rect x="950" y="579" width="247" height="30" rx="15" fill="#96aaff"/><text x="1390" y="603" font-size="24" fill="#aab4d7">59</text>
+<rect x="760" y="665" width="190" height="58" rx="29" fill="#1e2442" stroke="#ff6e6e" stroke-width="3"/><text x="855" y="703" font-size="28" font-weight="700" fill="#ff6e6e" text-anchor="middle">error</text><path d="M958 694 h52 M996 681 l16 13 l-16 13" stroke="#96c8ff" stroke-width="6" fill="none"/><rect x="1045" y="665" width="190" height="58" rx="29" fill="#1e2442" stroke="#ffc850" stroke-width="3"/><text x="1140" y="703" font-size="28" font-weight="700" fill="#ffc850" text-anchor="middle">lesson</text><path d="M1243 694 h52 M1281 681 l16 13 l-16 13" stroke="#96c8ff" stroke-width="6" fill="none"/><rect x="1330" y="665" width="190" height="58" rx="29" fill="#1e2442" stroke="#50dc8c" stroke-width="3"/><text x="1425" y="703" font-size="28" font-weight="700" fill="#50dc8c" text-anchor="middle">repair</text>
+<g font-size="20" font-weight="700" fill="#141830">
+<rect x="72" y="828" width="98" height="42" rx="21" fill="#8cf0be"/><text x="121" y="856" text-anchor="middle">FREE</text>
+<rect x="185" y="828" width="85" height="42" rx="21" fill="#8cf0be"/><text x="227" y="856" text-anchor="middle">MIT</text>
+<rect x="285" y="828" width="173" height="42" rx="21" fill="#8cf0be"/><text x="371" y="856" text-anchor="middle">30 SIGNALS</text>
+<rect x="473" y="828" width="198" height="42" rx="21" fill="#8cf0be"/><text x="572" y="856" text-anchor="middle">ETHICS FIRST</text>
+</g></svg>

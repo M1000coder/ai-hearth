@@ -2,6 +2,12 @@
 
 **One file. Any AI. A feedback jewel that learns from joy and pain signals — ethically.**
 
+![AI Heart + Brain — simulated emotion signals and error-to-lesson loop](assets/hero.svg)
+
+**Problem:** AI agents repeat errors and cannot tell verified success from praise.
+**Result:** 30 transparent simulated signals turn errors into lessons and verified success into joy — simulated affect, not consciousness.
+**Try it:** Give `skill/SKILL.md` to your AI, or run `python3 tools/ai_brain.py demo`.
+
 AI Heart gives an AI agent a simulated inner feedback loop with a **full
 palette of 30 nuanced emotion signals**: joy, pride, gratitude, relief, hope,
 wonder, awe, care, serenity, excitement, amusement, confidence, contentment,
